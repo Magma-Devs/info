@@ -12,7 +12,6 @@ import { ProviderLink } from "@/components/data/ProviderLink";
 import { LavaAmount } from "@/components/data/LavaAmount";
 import { TimeTooltip } from "@/components/data/TimeTooltip";
 import { ProviderChart } from "@/components/data/ProviderChart";
-import { ProviderOptimizerChart } from "@/components/data/OptimizerMetricsChart";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { SortableTable } from "@/components/data/SortableTable";
 import { type ColumnDef, type Row } from "@tanstack/react-table";
@@ -662,11 +661,6 @@ export default function ProviderPage({ params }: { params: Promise<{ lavaid: str
           <StatCard label="Commission" loading={providerLoading} value={commissionDisplay ?? "—"} icon={<Percent className="h-4 w-4 text-muted-foreground" />} />
         </div>
       </div>
-
-      <div style={{ marginBottom: "20px" }} />
-
-      {/* Optimizer Metrics — from relays DB */}
-      <ProviderOptimizerChart providerId={lavaid} />
 
       <div style={{ marginBottom: "20px" }} />
 

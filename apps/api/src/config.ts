@@ -69,10 +69,6 @@ export const config = {
     url: env("REDIS_URL"),
   },
 
-  relaysDb: {
-    url: env("RELAYS_DB_URL"),
-  },
-
   healthProbe: {
     enabled: envBool("ENABLE_HEALTH_PROBE"),
     region: env("HEALTH_PROBE_REGION") ?? "Local",
@@ -102,8 +98,6 @@ export const CACHE_TTL = {
   APR: 1800,
   /** Slow-moving validator / claimable rewards data. */
   SLOW_MOVING: 7200,
-  /** Optimizer metrics — aggregated hourly scores. */
-  OPTIMIZER: 21_600,
   /** Slowly-changing data that's mostly historical but could update
    *  (e.g. avatars, burn-rate overview that mixes historical+latest). */
   HISTORICAL: 86_400,

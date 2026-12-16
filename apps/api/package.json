@@ -28,7 +28,6 @@
     "fastify-plugin": "^5.1.0",
     "ioredis": "^5.4.0",
     "pino": "^10.0.0",
-    "postgres": "^3.4.9",
     "undici": "^6.27.0"
   },
   "devDependencies": {

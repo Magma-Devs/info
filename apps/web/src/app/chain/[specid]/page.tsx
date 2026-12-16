@@ -11,7 +11,6 @@ import { LavaAmount } from "@/components/data/LavaAmount";
 import { TimeTooltip } from "@/components/data/TimeTooltip";
 import { SortableTable } from "@/components/data/SortableTable";
 import { ChainChart } from "@/components/data/ChainChart";
-import { ChainOptimizerChart } from "@/components/data/OptimizerMetricsChart";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { formatNumberKMB, formatLava, formatLavaKMB } from "@/lib/format";
 import { Users, Coins, Box, Activity, BarChart3, ChevronRight } from "lucide-react";
@@ -486,11 +485,6 @@ export default function ChainPage({ params }: { params: Promise<{ specid: string
           icon={<Coins className="h-4 w-4 text-muted-foreground" />}
         />
       </div>
-
-      <div style={{ marginTop: "25px" }} />
-
-      {/* Optimizer Metrics — from relays DB */}
-      <ChainOptimizerChart specId={specid} providerInfo={stakesResp?.data} />
 
       <div style={{ marginTop: "25px" }} />
 

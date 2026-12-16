@@ -19,8 +19,6 @@ import { aprRoutes } from "./routes/apr.js";
 import { searchRoutes } from "./routes/search.js";
 import { lavaRoutes } from "./routes/lava.js";
 import { allProvidersAprRoutes } from "./routes/all-providers-apr.js";
-import { relaysDbPlugin } from "./plugins/relays-db.js";
-import { optimizerMetricsRoutes } from "./routes/optimizer-metrics.js";
 import { providerRewardsRoutes } from "./routes/provider-rewards.js";
 import { providerEstimatedRewardsRoutes } from "./routes/provider-estimated-rewards.js";
 import { providerClaimableRewardsRoutes } from "./routes/provider-claimable-rewards.js";
@@ -50,7 +48,6 @@ async function main() {
   await app.register(errorHandlerPlugin);
   await app.register(swaggerPlugin);
   await app.register(redisPlugin);
-  await app.register(relaysDbPlugin);
   await app.register(cachePlugin);
 
   await app.register(healthRoutes);
@@ -63,7 +60,6 @@ async function main() {
   await app.register(allProvidersAprRoutes, { prefix: "/all_providers_apr" });
   await app.register(searchRoutes);
   await app.register(lavaRoutes, { prefix: "/lava" });
-  await app.register(optimizerMetricsRoutes);
   await app.register(providerRewardsRoutes);
   await app.register(providerEstimatedRewardsRoutes);
   await app.register(providerClaimableRewardsRoutes);
